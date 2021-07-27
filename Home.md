@@ -11,8 +11,14 @@ A,D = move left and right
 S = block (D
 
 What vars , constants and functions are needed?
+vars;
+PlayerXpos
+PlayerYpos
+PlayerXspeed
+PlayerYspeed
 
-
+constant:
+Player_Size
 - Add details to the functions?
 
 
