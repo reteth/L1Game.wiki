@@ -12,13 +12,13 @@ S = block (D
 
 What vars , constants and functions are needed?
 vars;
-PlayerXpos
-PlayerYpos
-PlayerXspeed
-PlayerYspeed
+PlayerXpos ( where the player is on the X axies)
+PlayerYpos ( where the player is on the Y axies)
+PlayerXspeed ( how fast the player moves on the X axies)
+PlayerYspeed ( how fast the player moves on the Y axies)
 
 constant:
-Player_Size
+Player_Size ( how big the player is )
 
 functions:
 
