@@ -19,6 +19,9 @@ PlayerYspeed
 
 constant:
 Player_Size
+
+functions:
+
 - Add details to the functions?
 
 
