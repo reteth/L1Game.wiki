@@ -19,11 +19,11 @@ PlayerYspeed ( how fast the player moves on the Y axies)
 
 constant:
 Player_Size ( how big the player is )
-
+UP_KEY = 87 ( binds the key you want to be up to the key with the KEYCODE 87)
 functions:
 
-function: playerMove ( if key pressed move charcter )
+playerMove ( if key pressed move charcter )
          
 
 
-eg var playerXpos = num 
+
