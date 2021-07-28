@@ -22,7 +22,8 @@ Player_Size ( how big the player is )
 
 functions:
 
-- Add details to the functions?
+function: playerMove ( if key pressed move charcter )
+         
 
 
 eg var playerXpos = num 
