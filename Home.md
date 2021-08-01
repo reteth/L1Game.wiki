@@ -1,5 +1,5 @@
 What is game?
-The game is a 2d endless dodger where the player can block missiles, dodge lasers and reflect arrows
+The game is a 2d endless dodger where the player can fight endless enemys like space invaders
 
 How to u win / lose?
 The player will lose if any of the projectiles hit them, the aim of the game is the get the highest score(survival time)
