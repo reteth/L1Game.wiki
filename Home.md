@@ -6,9 +6,9 @@ The player will lose if any of the projectiles hit them, the aim of the game is 
 
 
 What keys are used / controls
-W = jump 
+W = fly up 
 A,D = move left and right
-S = block (D
+
 
 What vars , constants and functions are needed?
 vars;
